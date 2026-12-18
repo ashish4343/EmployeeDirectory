@@ -1,0 +1,40 @@
+
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "email": "rahul@gmail.com",
+      "department": "IT",
+      "city": "Vijayapura"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patil",
+      "email": "priya@gmail.com",
+      "department": "HR",
+      "city": "Belagavi"
+    },
+    {
+      "id": 3,
+      "name": "Amit Kumar",
+      "email": "amit@gmail.com",
+      "department": "Finance",
+      "city": "Bengaluru"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Joshi",
+      "email": "sneha@gmail.com",
+      "department": "IT",
+      "city": "Pune"
+    },
+    {
+      "id": 5,
+      "name": "Kiran Desai",
+      "email": "kiran@gmail.com",
+      "department": "HR",
+      "city": "Hubli"
+    }
+  ]
+}
